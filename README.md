@@ -84,8 +84,6 @@ Healthy               0.867    0.891    0.879
 Overall Accuracy: 87.15%
 ```
 
-## 📄 License
-
 ## 🙏 Acknowledgments
 
 - Kaggle Cassava Leaf Disease Classification Competition
