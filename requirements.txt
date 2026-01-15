@@ -1,0 +1,20 @@
+# Backend Requirements
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+
+# ML/AI
+torch
+
+torchvision
+timm
+Pillow
+numpy
+
+# Frontend\
+requests
+plotly
+pandas
